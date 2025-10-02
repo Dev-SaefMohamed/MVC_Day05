@@ -1,0 +1,11 @@
+﻿@model IEnumerable<MvcPracticeDay02.Models.Department>
+
+<h2>All Departments</h2>
+<ul>
+    @foreach (var dept in Model)
+    {
+        <li>
+            @Html.ActionLink(dept.Name, "ShowDetails", new { id = dept.Id })
+        </li>
+    }
+</ul>

@@ -1,0 +1,11 @@
+﻿@model MvcPracticeDay02.ViewModels.DepartmentDetailsVM
+
+<h2>@Model.DepartmentName</h2>
+<p>Department State: @Model.DepartmentState</p>
+
+<select>
+    @foreach (var student in Model.StudentsAbove25)
+    {
+        <option>@student</option>
+    }
+</select>
